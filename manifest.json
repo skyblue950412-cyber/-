@@ -1,0 +1,35 @@
+{
+  "name": "블로그 콘텐츠 비서실",
+  "short_name": "비서실",
+  "description": "청년농부 하린파파의 블로그 콘텐츠 비서실 — 여러 AI가 역할을 나눠 회의하고, 발행용 초안과 태그를 정리합니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#F6F7F9",
+  "theme_color": "#101114",
+  "categories": ["productivity", "business"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
